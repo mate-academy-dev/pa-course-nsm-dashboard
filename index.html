@@ -121,7 +121,10 @@ table.t tr:last-child td{border:none}
   <div class="full">
     <div class="sec">Деталі по місяцях</div>
     <div class="card">
-      <h3>Місячний зріз NSM · Кількість ночей / Бронювань / Дохід / MoM ріст</h3>
+      <h3>Місячний зріз NSM · Кількість ночей / Бронювань / Дохід / MoM ріст · Рівень NSM:
+        <span style="color:var(--green)">▲</span> понад 8&nbsp;000 ночей ·
+        <span style="color:var(--amber)">●</span> 5&nbsp;000–8&nbsp;000 ·
+        <span style="color:var(--airbnb)">▼</span> менше 5&nbsp;000</h3>
       <table class="t" id="monthTable"></table>
     </div>
   </div>
@@ -224,7 +227,7 @@ new Chart('browserChart',{type:'doughnut',data:{
 
 // ── MONTH TABLE ──────────────────────────────────────────────────────────────
 const tbl=document.getElementById('monthTable');
-tbl.innerHTML=`<tr><th>Місяць</th><th>Nights Booked</th><th>Бронювань</th><th>Revenue</th><th>MoM</th><th>Динаміка</th></tr>`;
+tbl.innerHTML=`<tr><th>Місяць</th><th>Nights Booked</th><th>Бронювань</th><th>Revenue</th><th>MoM</th><th>Рівень NSM</th></tr>`;
 const maxN=Math.max(...mNights);
 months.forEach((m,i)=>{
   const mom=mMom[i];
